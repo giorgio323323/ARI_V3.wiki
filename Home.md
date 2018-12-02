@@ -15,6 +15,8 @@ Installazione Python
 
 Librerie Python
 modulo Tkinter (il 3.6 va sostituito dalla versione di python installata sul proprio computer, per conoscerla lanciare python3 da riga di comando)
+
+
  apt-get install python3.6-tk
 
 modulo Sympy
