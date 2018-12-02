@@ -21,8 +21,8 @@ da shell di comando lanciare pip, se non risultasse installato fare
 
  apt-get install python3_pip
 
-### modulo Tkinter (il 3.6 va sostituito dalla versione di python installata sul proprio computer, per conoscerla lanciare python3 da riga di comando)
-
+### modulo Tkinter
+il 3.6 va sostituito dalla versione di python installata sul proprio computer, per conoscerla lanciare python3 da riga di comando
 
  apt-get install python3.6-tk
 
